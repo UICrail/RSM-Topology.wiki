@@ -8,5 +8,15 @@ For that reason, the SNCF ARIANE model, RailTopoModel (UIC IRS30100) and their s
 
 | Graph | RSM concept   | denotes  |
 | ----- | ------------- | -------- |
-| Node  | NetElement    | tracks, track segments, aggregations thereof |
-| Edge  | NetRelation   | relations between the above |
+| Node  | NetElement    | tracks, track segments, aggregations thereof (material) |
+| Edge  | NetRelation   | relations between the above (immaterial) |
+
+As a consequence, the physical inventory of the tracks is entirely described by the set of nodes.
+
+## Narrowing the NetElement concept
+
+From the point of view of graph theory, there is no need to narrow down or specialize the understanding of NetElement.
+
+The need arises from a practical point of view: given a real network (in the field, on the map, on a schema), can we define a set of Net Elements in a deterministic way, i.e. not depending on a particular toolchain, or a particular understanding, or on particular track technologies?
+
+There seems to be only one answer
