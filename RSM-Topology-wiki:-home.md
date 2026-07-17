@@ -6,7 +6,7 @@ Graphs are composed of nodes (or vertices) and edges. Traditional graph represen
 
 For that reason, the SNCF ARIANE model, RailTopoModel (UIC IRS30100) and their successor models chose to represent all material parts of the iron network as nodes called "net elements". Edges, called "net relations", represent how net elements are connected to their neighbours.
 
-| Graph | RSM class   | 
-| ----- | ----------- |
-| Node  | NetElement  | 
-| Edge  | NetRelation |
+| Graph | RSM concept   | denotes  |
+| ----- | ------------- | -------- |
+| Node  | NetElement    | tracks, track segments, aggregations thereof |
+| Edge  | NetRelation   | relations between the above |
