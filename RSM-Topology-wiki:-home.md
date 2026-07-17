@@ -4,4 +4,9 @@ The railway network is understood here as the "iron network" (materialized by tr
 
 Graphs are composed of nodes (or vertices) and edges. Traditional graph representations would assign stations to nodes and railway lines to edges. This seems a natural standpoint when considering passenger traffic. For describing the network itself, this standpoint is no longer natural, as the same elements (tracks) are described in different ways (nodes or edges) depending on the intended usage, which may vary.
 
-For that reason, the SNCF ARIANE model, RailTopoModel (UIC IRS30100) and their successor models chose to represent all material parts of the iron network as nodes called "net elements", while edges only represent how net elements are connected to their neighbours.
+For that reason, the SNCF ARIANE model, RailTopoModel (UIC IRS30100) and their successor models chose to represent all material parts of the iron network as nodes called "net elements". Edges, called "net relations", represent how net elements are connected to their neighbours.
+
+| Graph | RSM class   | 
+| ----- | ----------- |
+| Node  | NetElement  | 
+| Edge  | NetRelation |
