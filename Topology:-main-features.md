@@ -1,3 +1,7 @@
+## Purpose
+
+Expose the basic concepts of network topology and their evolution.
+
 ## Network: graph representation
 
 The railway network is understood here as the "iron network" (materialized by tracks, i.e. rails fastened on sleepers). Arguably, a railway network in the wider sense is composed of many other networks: radio, overhead contact line, etc.
