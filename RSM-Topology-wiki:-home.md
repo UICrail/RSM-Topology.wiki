@@ -36,3 +36,11 @@ Advantages:
 
 Drawbacks:
 * if a branch track is added somewhere along a track, the linear element corresponding to that track must be split. So one additional track results in three additional linear elements (not an issue) plus a deleted one (if it was referred to, all references will need to be updated). As this is a relatively rare event, such reference updates seem manageable.
+
+## Refining the non-linear element concept
+
+In earlier RTM or RSM versions, non-linear elements had no extension (they were associated with an intrinsic coordinate of value 0). This matches the original intent of RTM, namely that from a distant point of view, a railway network is composed of stations linked by lines, with stations being dots and lines being curves on a small-scale map (MACRO representation).
+
+In the present version, linear elements have two extremities (through which vehicles can enter or leave the element). Non-linear elements may have more "extremities" (e.g. a station on a double-track line has four "extremities").
+
+This change reduces the information loss when moving from a MICRO representation (track level) to a MACRO representation (line and station level). Also, there is no longer any technical need for segregating representation levels, as they only differ by their level of detail. It is up to the model user to tidy up the network representation levels if needed. 
