@@ -35,7 +35,7 @@ Advantages:
 * path finding is much easier, as we will see.
 
 Drawbacks:
-* if a branch track is added somewhere along a track, the linear element corresponding to that track must be split. So one additional track results in three additional linear elements (not an issue) plus a deleted one (if it was referred to, all references will need to be updated). As this is a relatively rare event, such reference updates seem manageable.
+* if a branch track is added somewhere along a track, the linear element corresponding to that track must be split. So one additional track (in the field) results in three additional linear elements in the model and a deleted one: if it was referred to, all references will need to be updated. As this is a relatively rare event, such reference updates seem manageable.
 
 ## Refining the non-linear element concept
 
