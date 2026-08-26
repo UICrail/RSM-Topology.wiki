@@ -11,7 +11,7 @@ For that reason, the SNCF ARIANE model, RailTopoModel (UIC IRS30100) and their s
 | Node  | NetElement    | tracks, track segments, aggregations thereof (material) |
 | Edge  | NetRelation   | relations between the above (immaterial) |
 
-As a consequence, the physical inventory of the tracks is entirely described by the set of nodes.
+As a consequence, the physical inventory of the tracks is entirely and homogeneously described by the set of nodes.
 
 ## Narrowing the NetElement concept
 
