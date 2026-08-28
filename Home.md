@@ -8,4 +8,6 @@ Welcome to the RSM-Topology wiki!
 
 [[Navigabilities]]
 
+[[Modeling choices]]
+
 ## Annexes
