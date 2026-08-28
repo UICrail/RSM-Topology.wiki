@@ -1,0 +1,3 @@
+## Purpose
+
+The primary purpose of any ontology is to formalize the concepts and relationships of a particular domain. There is however no single way of doing this, and some omissions may be beneficial in practice. Here, we continue to follow the guideline of UML versions of RTM, namely to set up a (semantic) model that is both "conceptual and implementable", with some attention devoted to decidability and tractability of queries - the assurance that queries will return data in a reasonable amount of time and using a reasonable amount of resources.
